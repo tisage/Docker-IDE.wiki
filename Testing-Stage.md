@@ -9,10 +9,18 @@
 # Linux Server Docker Code Server
 https://github.com/linuxserver/docker-code-server
 - [x] Basic Installation
-- [ ] Build Dockerfile
+- [x] Build Dockerfile
+- [x] Add dependencies
+- [ ] Install Extensions
+- [ ] User Management
+- [x] Login Credentials
 
 # Code Server
 https://github.com/coder/code-server
 - [x] Basic Installation
-- [ ] Build Dockerfile
-- [ ] 
+- [x] Build Dockerfile
+- [x] Add dependencies
+- [ ] Install Extensions
+- [ ] User Management
+- [ ] Login Credentials
+
